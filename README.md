@@ -5,8 +5,11 @@
 
 > USD Orchestration Tool for VFX. Compose layers. Instance massively. Render.
 
-<!-- TODO: add hero render image -->
-<!-- ![BIF Render](renders/hero.png) -->
+![Animal Logic's ALab scene, textured, in BIF's Vulkan viewport](assets/screenshots/alabs_vulkan_texture_clean.png)
+
+*Animal Logic's ALab USD scene in BIF's Vulkan viewport.*
+
+**[Documentation](https://byvfx.github.io/bif/)** · **[Download for Windows](https://github.com/byvfx/bif/releases/latest)** · **[Build from source](#building-from-source)**
 
 ---
 
@@ -27,7 +30,7 @@ Built from scratch in Rust with a USD-native pipeline. Inspired by Katana's laye
 | **USD-Native** | Full C++ bridge — USDA/USDC, references, payloads, deferred loading |
 | **Massive Instancing** | 10K-1M instances with GPU LOD culling |
 | **Dual Rendering** | Vulkan viewport (60 FPS) + Ivar CPU path tracer (OpenPBR Surface v1.1) |
-| **Node Graph** | 10 node types — scatter, instance, export, cache, graft |
+| **Node Graph** | 13 node types — scatter, instance, export, cache, graft |
 | **Materials** | OpenPBR + UsdPreviewSurface + MaterialX import |
 | **Batch Render** | EXR sequences with AOVs, camera animation, OIDN denoising |
 | **Persistence** | .bif/.bifa project files, auto/manual eval modes, cache nodes |
@@ -88,9 +91,9 @@ bif/
 
 | Metric | Value |
 |--------|-------|
-| Rust LOC | ~50,000 |
-| Tests | 500+ |
-| Node types | 10 |
+| Rust LOC | ~74,000 |
+| Tests | 700+ |
+| Node types | 13 |
 | Viewport FPS | 60+ (VSync) |
 | Max instances | 1M+ with LOD |
 | Embree BVH build | 28ms |
@@ -165,6 +168,7 @@ See **[CLAUDE.md](CLAUDE.md)** for detailed build instructions and feature flags
 
 | Doc | Description |
 |-----|-------------|
+| [BIF docs](https://byvfx.github.io/bif/) | Manual and USD reference |
 | [CHANGELOG.md](CHANGELOG.md) | Release notes |
 | [HOUDINI_EXPORT.md](docs/archive/HOUDINI_EXPORT.md) | USD export best practices |
 | [devlog/](devlog/) | Session-by-session development logs |
