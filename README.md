@@ -1,6 +1,7 @@
 # BIF
 
 [![CI/CD](https://github.com/byvfx/bif/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/byvfx/bif/actions/workflows/ci.yml)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20BIF-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/byvfx)
 
 > USD Orchestration Tool for VFX. Compose layers. Instance massively. Render.
 
