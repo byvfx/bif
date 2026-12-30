@@ -15,7 +15,7 @@ members = [
 version = "0.16.9"
 edition = "2021"
 authors = ["Brandon Young"]
-license = "MIT"
+license = "AGPL-3.0-or-later"
 repository = "https://github.com/byvfx/bif"
 
 [workspace.dependencies]

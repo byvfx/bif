@@ -51,4 +51,4 @@ Built from scratch in Rust with a USD-native pipeline. Inspired by Katana's laye
 
 - [GitHub Repository](https://github.com/byvfx/bif)
 - [Roadmap](https://github.com/byvfx/bif/blob/main/MILESTONES.md)
-- [License (MIT)](https://github.com/byvfx/bif/blob/main/LICENSE)
+- [License (AGPL-3.0-or-later)](https://github.com/byvfx/bif/blob/main/LICENSE)
