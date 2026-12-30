@@ -183,9 +183,16 @@ BIF is in active development. No contributions at this time, but feel free to op
 
 ## License
 
-MIT — See [LICENSE](LICENSE)
+Copyright (C) Brandon Young.
 
----
+Licensed under the [GNU Affero General Public License v3.0 or later](LICENSE) (AGPL-3.0-or-later).
+You may use, change and share it, commercially too, provided that whatever you distribute, or run
+for others over a network, with this code in it is released under the same licence, with its source.
+
+Releases made before 2026-12-30 were under the MIT licence, and those copies stay MIT.
+
+Commercial licences, for use in a closed-source product or service, are available: contact
+Brandon Young through [byvfx.com](https://byvfx.com).
 
 ## Acknowledgments
 
