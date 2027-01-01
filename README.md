@@ -181,6 +181,13 @@ BIF is in active development. No contributions at this time, but feel free to op
 
 ---
 
+## Related projects
+
+- [Floki](https://github.com/byvfx/floki) — Inspect multilayer EXR renders and compare passes.
+- [Bjorn](https://github.com/byvfx/bjorn) — Coordinate VFX tasks across OpenUSD, Blender, Nuke, and ComfyUI.
+
+[More experiments and software](https://byvfx.github.io/)
+
 ## License
 
 Copyright (C) Brandon Young.
